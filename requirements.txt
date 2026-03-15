@@ -1,0 +1,11 @@
+langchain-google-genai
+langchain-openai
+langchain-anthropic
+langgraph
+python-dotenv
+edge-tts
+pydub
+openai
+tavily-python
+fastapi
+uvicorn
